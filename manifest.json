@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "FlowFlick",
+  "version": "1.2.0",
+  "description": "Infinite Vibe Scroll for Shorts, Reels, and TikTok.",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "FlowFlick Settings"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.youtube.com/*",
+        "*://*.facebook.com/*",
+        "*://*.instagram.com/*",
+        "*://*.x.com/*",
+        "*://*.twitter.com/*",
+        "*://*.tiktok.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
