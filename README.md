@@ -1,20 +1,22 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# FlowFleck
 
-# Run and deploy your AI Studio app
+FlowFleck is an experimental React/TypeScript UI prototype for the FlowFlick short-form video auto-scroller. It is not the maintained extension release; see [FlowFlick](https://github.com/bicky911/FlowFlick) for the current project.
 
-This contains everything you need to run your app locally.
+This prototype explores settings for supported sites, auto-advance, Zen Mode, and sponsored-content filtering. Its UI and platform behavior may differ from the maintained extension.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1XXRCdcdRV3lRKCWvsjgVnKkHxNYe218z
+## Run locally
 
-## Run Locally
+Requirements: Node.js and npm.
 
-**Prerequisites:**  Node.js
+```sh
+npm install
+npm run dev
+```
 
+To create a production build:
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```sh
+npm run build
+```
+
+This repository is a prototype and is not the recommended source for installing FlowFlick.
